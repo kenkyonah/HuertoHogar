@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Categorías - HuertoHogar</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+    <div class="contenedor header-contenido">
+        <img src="image/logo.png" alt="HuertoHogar Logo" class="logo">
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="categoria.html" aria-current="page">Categorías</a>
+            <a href="registro.html">Registrarse</a>
+            <a href="login.html">Ingresar</a>
+            <a href="reseña.html">Reseñas</a>
+            <a href="pedido.html">Pedidos</a>
+            <a href="envio.html" aria-current="page">Envíos</a>
+            <a href="carrito.html" class="carrito-link">🛒 Carrito (<span id="contadorCarrito">0</span>)</a>
+        </nav>
+    </div>
+</header>
+
+<main class="contenedor">
+    <h2>🥑 Categorías y Productos</h2>
+
+    <!-- Frutas Frescas -->
+    <section class="seccion-categoria" id="frutas">
+        <h3>Frutas Frescas</h3>
+        <div class="productos-grid">
+            <article class="producto-detalle">
+                <img src="image/Manzana.png" alt="Manzanas Fuji">
+                <h4>FR001 - Manzanas Fuji</h4>
+                <p>Manzanas crujientes y dulces, cultivadas en el Valle del Maule.</p>
+                <p><strong>Precio:</strong> $1,200 CLP/kg</p>
+                <button class="btn" data-add-to-cart data-name="Manzanas Fuji" data-price="1200">
+                    Agregar al carrito
+                </button>
+            </article>
+
+            <article class="producto-detalle">
+                <img src="image/Naranja.png" alt="Naranjas Valencia">
+                <h4>FR002 - Naranjas Valencia</h4>
+                <p>Jugosas y ricas en vitamina C, ideales para zumos frescos.</p>
+                <p><strong>Precio:</strong> $1,000 CLP/kg</p>
+                <button class="btn" data-add-to-cart data-name="Naranjas Valencia" data-price="1000">
+                    Agregar al carrito
+                </button>
+            </article>
+
+            <article class="producto-detalle">
+                <img src="image/Platano.png" alt="Plátanos Cavendish">
+                <h4>FR003 - Plátanos Cavendish</h4>
+                <p>Plátanos maduros y dulces, perfectos para el desayuno o como snack energético.</p>
+                <p><strong>Precio:</strong> $800 CLP/kg</p>
+                <button class="btn" data-add-to-cart data-name="Plátanos Cavendish" data-price="800">
+                    Agregar al carrito
+                </button>
+            </article>
+        </div>
+    </section>
+
+    <!-- Verduras Orgánicas -->
+    <section class="seccion-categoria" id="verduras">
+        <h3>Verduras Orgánicas</h3>
+        <div class="productos-grid">
+            <article class="producto-detalle">
+                <img src="image/Zanahoria.png" alt="Zanahorias Orgánicas">
+                <h4>VR001 - Zanahorias Orgánicas</h4>
+                <p>Zanahorias crujientes cultivadas sin pesticidas en la Región de O'Higgins.</p>
+                <p><strong>Precio:</strong> $900 CLP/kg</p>
+                <button class="btn" data-add-to-cart data-name="Zanahorias Orgánicas" data-price="900">
+                    Agregar al carrito
+                </button>
+            </article>
+
+            <article class="producto-detalle">
+                <img src="image/Espinaca.png" alt="Espinacas Frescas">
+                <h4>VR002 - Espinacas Frescas</h4>
+                <p>Espinacas frescas y nutritivas, perfectas para ensaladas y batidos verdes.</p>
+                <p><strong>Precio:</strong> $700 CLP/bolsa</p>
+                <button class="btn" data-add-to-cart data-name="Espinacas Frescas" data-price="700">
+                    Agregar al carrito
+                </button>
+            </article>
+
+            <article class="producto-detalle">
+                <img src="image/Pimenton.png" alt="Pimientos Tricolores">
+                <h4>VR003 - Pimientos Tricolores</h4>
+                <p>Pimientos rojos, amarillos y verdes, ideales para salteados y platos coloridos.</p>
+                <p><strong>Precio:</strong> $1,500 CLP/kg</p>
+                <button class="btn" data-add-to-cart data-name="Pimientos Tricolores" data-price="1500">
+                    Agregar al carrito
+                </button>
+            </article>
+        </div>
+    </section>
+
+    <!-- Productos Orgánicos -->
+    <section class="seccion-categoria" id="organicos">
+        <h3>Productos Orgánicos</h3>
+        <div class="productos-grid">
+            <article class="producto-detalle">
+                <img src="image/Miel.png" alt="Miel Orgánica">
+                <h4>PO001 - Miel Orgánica</h4>
+                <p>Miel pura y orgánica producida por apicultores locales.</p>
+                <p><strong>Precio:</strong> $5,000 CLP/frasco</p>
+                <button class="btn" data-add-to-cart data-name="Miel Orgánica" data-price="5000">
+                    Agregar al carrito
+                </button>
+            </article>
+        </div>
+    </section>
+<!-- Productos Lacteos -->
+<section class="seccion-categoria" id="lacteos">
+    <h3>Productos Lácteos</h3>
+    <div class="productos-grid">
+        <article class="producto-detalle">
+            <img src="image/Yogurt.png" alt="Yogurt artesanal">
+            <h4>L001 - Yogurt artesanal</h4>
+            <p>Yogurt artesanal cremoso y natural.</p>
+            <p><strong>Precio:</strong> $900 CLP/frasco</p>
+            <button class="btn" data-add-to-cart data-name="Yogurt artesanal" data-price="900">
+                Agregar al carrito
+            </button>
+        </article>
+    </div>
+</section>
+</main>
+
+<footer>
+    <div class="contenedor footer-contenido">
+        <div class="footer-seccion">
+            <h3>HuertoHogar</h3>
+            <p>Llevando la frescura y calidad del campo a tu hogar.</p>
+
+            <div class="footer-seccion">
+                <h3>Contacto</h3>
+                <p>Email: <a href="mailto:contacto@huertohogar.cl">contacto@huertohogar.cl</a></p>
+                <p>Teléfono: +56 2 2345 6789</p>
+            </div>
+
+        </div>
+        <div class="footer-seccion">
+            <h3>Enlaces rápidos</h3>
+            <p><a href="index.html">Inicio</a></p>
+            <p><a href="categoria.html">Categorías</a></p>
+            <p><a href="registro.html">Registrarse</a></p>
+            <p><a href="login.html">Ingresar</a></p>
+            <a href="reseña.html">Reseñas</a>
+            <a href="pedido.html">Pedidos</a>
+            <a href="envio.html" aria-current="page">Envíos</a>
+            <p><a href="carrito.html">Carrito</a></p>
+        </div>
+    </div>
+    <div class="contenedor"><p>&copy; 2025 HuertoHogar</p></div>
+</footer>
+
+<script src="carrito.js" defer></script>
+<script src="pedido.js" defer></script>
+</body>
+</html>

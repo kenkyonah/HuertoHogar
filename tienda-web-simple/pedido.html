@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pedidos - HuertoHogar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pedidos.css">
+</head>
+<body>
+<header>
+    <div class="contenedor header-contenido">
+        <img src="image/logo.png" alt="HuertoHogar Logo" class="logo">
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="categoria.html">Categorías</a>
+            <a href="registro.html">Registrarse</a>
+            <a href="login.html">Ingresar</a>
+            <a href="reseña.html">Reseñas</a>
+            <a href="pedido.html" aria-current="page">Pedidos</a>
+            <a href="envio.html" aria-current="page">Envíos</a>
+            <a href="carrito.html" class="carrito-link">🛒 Carrito (<span id="contadorCarrito">0</span>)</a>
+        </nav>
+    </div>
+</header>
+
+<main class="contenedor">
+    <h2>Procesamiento y seguimiento de pedidos</h2>
+
+
+    <section class="pedido-card">
+        <h3>Confirmar pedido</h3>
+        <div id="resumenPedido"></div>
+        <button class="btn" id="confirmarPedido">Confirmar pedido</button>
+    </section>
+
+
+    <section class="pedido-card" id="boletaSection" style="display:none;">
+        <h3>Boleta generada</h3>
+        <pre id="boleta"></pre>
+    </section>
+
+
+    <section class="pedido-card" id="estadoSection" style="display:none;">
+        <h3>Estado del pedido</h3>
+        <div class="estado-pedido">
+            <div class="estado" id="estado1">Preparación</div>
+            <div class="estado" id="estado2">En camino</div>
+            <div class="estado" id="estado3">Entregado</div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="contenedor footer-contenido">
+        <div class="footer-seccion">
+            <h3>HuertoHogar</h3>
+            <p>Llevando la frescura y calidad del campo a tu hogar.</p>
+        </div>
+        <div class="footer-seccion">
+            <h3>Enlaces rápidos</h3>
+            <p><a href="index.html">Inicio</a></p>
+            <p><a href="categoria.html">Categorías</a></p>
+            <p><a href="registro.html">Registrarse</a></p>
+            <p><a href="login.html">Ingresar</a></p>
+            <a href="reseña.html">Reseñas</a>
+            <a href="pedido.html">Pedidos</a>
+            <a href="envio.html" aria-current="page">Envíos</a>
+            <p><a href="carrito.html">Carrito</a></p>
+        </div>
+    </div>
+    <div class="contenedor"><p>&copy; 2025 HuertoHogar</p></div>
+</footer>
+
+<script src="carrito.js" defer></script>
+<script src="pedido.js" defer></script>
+</body>
+</html>

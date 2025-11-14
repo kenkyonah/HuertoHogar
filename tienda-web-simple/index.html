@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HuertoHogar - Productos Frescos del Campo a tu Hogar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="shortcut icon" href="image/logo.png">
+    <script src="app.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="contenedor header-contenido">
+        <img src="image/logo.png" alt="HuertoHogar Logo" class="logo">
+        <nav>
+        <a href="index.html">Inicio</a>
+        <a href="categoria.html">Categorías</a>
+        <a href="registro.html">Registrarse</a>
+        <a href="login.html">Ingresar</a>
+            <a href="reseña.html">Reseñas</a>
+            <a href="pedido.html" aria-current="page">Pedidos</a>
+            <a href="envio.html" aria-current="page">Envíos</a>
+        <a href="carrito.html" class="carrito-link">🛒 Carrito (<span id="contadorCarrito">0</span>)</a>
+
+    </nav>
+
+    </div>
+</header>
+
+<section class="hero">
+    <div class="contenedor">
+        <h2>Productos frescos del campo a tu hogar</h2>
+        <p>Conectamos a las familias chilenas con el campo, promoviendo un estilo de vida saludable y sostenible</p>
+        <a href="categoria.html" class="btn btn-grande">Explorar Productos</a>
+    </div>
+</section>
+
+<main class="contenedor">
+    <section aria-labelledby="categorias-titulo">
+        <h2 id="categorias-titulo">Nuestras Categorías</h2>
+
+        <div class="categorias">
+            <article class="categoria">
+                <img src="image/frutasfrescas.png" alt="Frutas Frescas">
+                <div class="categoria-contenido">
+                    <h3>Frutas Frescas</h3>
+                    <p>Selección de frutas cultivadas en el punto óptimo de madurez para asegurar su sabor y frescura.</p>
+                    <a href="categoria.html#frutas" class="btn">Ver productos</a>
+                </div>
+            </article>
+
+            <article class="categoria">
+                <img src="image/verdurasorganicas.png" alt="Verduras Orgánicas">
+                <div class="categoria-contenido">
+                    <h3>Verduras Orgánicas</h3>
+                    <p>Verduras cultivadas sin pesticidas ni químicos, garantizando un sabor auténtico y natural.</p>
+                    <a href="categoria.html#verduras" class="btn">Ver productos</a>
+                </div>
+            </article>
+
+            <article class="categoria">
+                <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Productos Orgánicos">
+                <div class="categoria-contenido">
+                    <h3>Productos Orgánicos</h3>
+                    <p>Elaborados con ingredientes naturales procesados de manera responsable para mantener sus beneficios.</p>
+                    <a href="categoria.html#organicos" class="btn">Ver productos</a>
+                </div>
+            </article>
+
+            <article class="categoria">
+                <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Productos Lácteos">
+                <div class="categoria-contenido">
+                    <h3>Productos Lácteos</h3>
+                    <p>Leches, yogures y derivados que conservan su frescura y sabor auténtico desde granjas locales.</p>
+                    <a href="categoria.html#lacteos" class="btn">Ver productos</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section aria-labelledby="productos-titulo">
+        <h2 id="productos-titulo">Productos destacados</h2>
+
+        <div class="productos-grid">
+            <article class="producto">
+                <img src="image/Manzana.png" alt="Manzanas Fuji">
+                <h3>Manzanas Fuji</h3>
+                <p>Manzanas crujientes y dulces, cultivadas en el Valle del Maule.</p>
+                <div class="producto-precio">$1,200 CLP/kg</div>
+                <div class="producto-stock">Stock: 150 kg</div>
+                <button class="btn" data-demo-btn>Agregar al carrito</button>
+            </article>
+
+            <article class="producto">
+                <img src="image/Naranja.png" alt="Naranjas Valencia">
+                <h3>Naranjas Valencia</h3>
+                <p>Jugosas y ricas en vitamina C, ideales para zumos frescos.</p>
+                <div class="producto-precio">$1,000 CLP/kg</div>
+                <div class="producto-stock">Stock: 200 kg</div>
+                <button class="btn" data-demo-btn>Agregar al carrito</button>
+            </article>
+
+            <article class="producto">
+                <img src="image/Miel.png" alt="Miel Orgánica">
+                <h3>Miel Orgánica</h3>
+                <p>Miel pura y orgánica producida por apicultores locales.</p>
+                <div class="producto-precio">$5,000 CLP/500g</div>
+                <div class="producto-stock">Stock: 50 frascos</div>
+                <button class="btn" data-demo-btn>Agregar al carrito</button>
+            </article>
+
+            <article class="producto">
+                <img src="image/Zanahoria.png" alt="Zanahorias Orgánicas">
+                <h3>Zanahorias Orgánicas</h3>
+                <p>Cultivadas sin pesticidas en la Región de O'Higgins.</p>
+                <div class="producto-precio">$900 CLP/kg</div>
+                <div class="producto-stock">Stock: 100 kg</div>
+                <button class="btn" data-demo-btn>Agregar al carrito</button>
+            </article>
+        </div>
+    </section>
+
+    <section class="beneficios">
+        <h2>¿Por qué elegir HuertoHogar?</h2>
+        <ul>
+            <li>🌱 Agricultura sostenible certificada</li>
+            <li>🚚 Entrega rápida a todo Chile</li>
+            <li>🤝 Apoyo a productores locales</li>
+            <li>💚 Reduce tu huella de carbono</li>
+        </ul>
+    </section>
+
+    <section class="seccion" aria-labelledby="nosotros-titulo">
+        <h2 id="nosotros-titulo">Nuestras tiendas</h2>
+        <p>Con más de 6 años de experiencia, operamos en más de 6 puntos a lo largo de Chile:</p>
+
+        <ul class="lista-tiendas">
+            <li>Santiago</li>
+            <li>Puerto Montt</li>
+            <li>Villarica</li>
+            <li>Nacimiento</li>
+            <li>Viña del Mar</li>
+            <li>Valparaíso</li>
+            <li>Concepción</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <div class="contenedor footer-contenido">
+        <div class="footer-seccion">
+            <h3>HuertoHogar</h3>
+            <p>Llevando la frescura y calidad del campo a tu hogar.</p>
+
+            <div class="footer-seccion">
+                <h3>Contacto</h3>
+                <p>Email: <a href="mailto:contacto@huertohogar.cl">contacto@huertohogar.cl</a></p>
+                <p>Teléfono: +56 2 2345 6789</p>
+            </div>
+
+        </div>
+        <div class="footer-seccion">
+            <h3>Enlaces rápidos</h3>
+            <p><a href="index.html">Inicio</a></p>
+            <p><a href="categoria.html">Categorías</a></p>
+            <p><a href="registro.html">Registrarse</a></p>
+            <p><a href="login.html">Ingresar</a></p>
+            <a href="reseña.html">Reseñas</a>
+            <a href="pedido.html">Pedidos</a>
+            <a href="envio.html" aria-current="page">Envíos</a>
+            <p><a href="carrito.html">Carrito</a></p>
+        </div>
+    </div>
+    <div class="contenedor"><p>&copy; 2025 HuertoHogar</p></div>
+</footer>
+
+<script src="carrito.js" defer></script>
+<script src="pedido.js" defer></script>
+</body>
+</html>
+

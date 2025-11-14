@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Envíos - HuertoHogar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="envios.css">
+</head>
+<body>
+<header>
+    <div class="contenedor header-contenido">
+        <img src="image/logo.png" alt="HuertoHogar Logo" class="logo">
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="categoria.html">Categorías</a>
+            <a href="registro.html">Registrarse</a>
+            <a href="login.html">Ingresar</a>
+            <a href="reseña.html">Reseñas</a>
+            <a href="pedido.html">Pedidos</a>
+            <a href="envio.html" aria-current="page">Envíos</a>
+            <a href="carrito.html" class="carrito-link">🛒 Carrito (<span id="contadorCarrito">0</span>)</a>
+        </nav>
+    </div>
+</header>
+
+<main class="contenedor">
+    <h2>Gestión y seguimiento de envíos</h2>
+
+    <!-- Rastrear pedido -->
+    <section class="envio-card">
+        <h3>Rastrea tu pedido</h3>
+        <label for="tracking">Número de seguimiento:</label>
+        <input type="text" id="tracking" placeholder="Ej: HH-12345">
+        <button class="btn" id="btnRastrear">Rastrear</button>
+
+        <div id="estadoEnvio" style="display:none;">
+            <h4>Estado actual</h4>
+            <p id="mensajeEstado"></p>
+        </div>
+    </section>
+
+    <!-- Selección de fecha de entrega -->
+    <section class="envio-card">
+        <h3>Selecciona tu fecha de entrega preferida</h3>
+        <input type="date" id="fechaEntrega">
+        <button class="btn" id="btnGuardarFecha">Guardar fecha</button>
+        <p id="mensajeFecha"></p>
+    </section>
+</main>
+
+<footer>
+    <div class="contenedor footer-contenido">
+        <div class="footer-seccion"><h3>HuertoHogar</h3><p>Productos frescos directo del campo.</p></div>
+        <div class="footer-seccion">
+            <h3>Enlaces rápidos</h3>
+            <p><a href="index.html">Inicio</a></p>
+            <p><a href="categoria.html">Categorías</a></p>
+            <p><a href="registro.html">Registrarse</a></p>
+            <p><a href="login.html">Ingresar</a></p>
+            <p><a href="reseña.html">Reseñas</a></p>
+            <p><a href="pedido.html">Pedidos</a></p>
+            <p><a href="envio.html">Envíos</a></p>
+            <p><a href="carrito.html">Carrito</a></p>
+
+        </div>
+    </div>
+    <div class="contenedor"><p>&copy; 2025 HuertoHogar</p></div>
+</footer>
+
+<script src="carrito.js" defer></script>
+<script src="envios.js" defer></script>
+</body>
+</html>

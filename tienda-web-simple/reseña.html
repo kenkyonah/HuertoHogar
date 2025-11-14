@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reseñas - HuertoHogar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+<header>
+    <div class="contenedor header-contenido">
+        <img src="image/logo.png" alt="HuertoHogar Logo" class="logo">
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="categoria.html">Categorías</a>
+            <a href="registro.html">Registrarse</a>
+            <a href="login.html">Ingresar</a>
+            <p><a href="reseña.html">Reseñas</a></p>
+            <a href="pedido.html" aria-current="page">Pedidos</a>
+            <a href="envio.html" aria-current="page">Envíos</a>
+            <a href="carrito.html" class="carrito-link">🛒 Carrito (<span id="contadorCarrito">0</span>)</a>
+        </nav>
+    </div>
+</header>
+
+<main class="contenedor resenas-contenedor">
+    <section aria-labelledby="resenas-titulo">
+        <h2 id="resenas-titulo">Danos tu opinión</h2>
+        <p class="small-muted">Tu reseña ayuda a otros clientes y nos ayuda a mejorar. Gracias por tomarte el tiempo.</p>
+
+        <div class="resenas-form" role="region" aria-labelledby="form-titulo">
+            <h3 id="form-titulo">Dejar una reseña</h3>
+
+            <form id="formResena" novalidate>
+                <div class="campo campo-inline">
+                    <div class="campo">
+                        <label for="nombre">Nombre</label>
+                        <input id="nombre" name="nombre" type="text" placeholder="Ej: Ana Pérez" required minlength="2" />
+                        <small class="error" id="err-nombre" aria-live="polite"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Correo (opcional)</label>
+                        <input id="email" name="email" type="email" placeholder="Ej: ana@mail.com" autocomplete="email" />
+                        <small class="error" id="err-email" aria-live="polite"></small>
+                    </div>
+                </div>
+
+                <div class="campo" style="margin-top:1rem;">
+                    <label>Valoración</label>
+                    <div class="estrellas" id="ratingWidget" role="radiogroup" aria-label="Valoración de 1 a 5 estrellas">
+                        <span class="estrella" data-value="1" role="radio" aria-checked="false" tabindex="0">★</span>
+                        <span class="estrella" data-value="2" role="radio" aria-checked="false" tabindex="0">★</span>
+                        <span class="estrella" data-value="3" role="radio" aria-checked="false" tabindex="0">★</span>
+                        <span class="estrella" data-value="4" role="radio" aria-checked="false" tabindex="0">★</span>
+                        <span class="estrella" data-value="5" role="radio" aria-checked="false" tabindex="0">★</span>
+                        <span class="small-muted" id="ratingLabel" style="margin-left:.5rem;">0/5</span>
+                    </div>
+                    <small class="error" id="err-rating" aria-live="polite"></small>
+                </div>
+
+                <div class="campo" style="margin-top:1rem;">
+                    <label for="comentario">Tu reseña</label>
+                    <textarea id="comentario" name="comentario" rows="4" placeholder="Escribe aquí tu experiencia..." required minlength="10"></textarea>
+                    <small class="error" id="err-comentario" aria-live="polite"></small>
+                </div>
+
+                <div style="display:flex; gap:1rem; align-items:center; margin-top:1rem;">
+                    <button class="btn-primario" type="submit">Enviar reseña</button>
+                    <button id="limpiarBtn" type="button" class="btn" aria-label="Limpiar formulario">Limpiar</button>
+                </div>
+            </form>
+        </div>
+
+        <div style="max-width:900px; margin: 1.5rem auto;">
+            <div class="promedio" aria-live="polite">
+                <div id="avgStars" class="estrellas" aria-hidden="true"></div>
+                <div><span class="valor" id="avgValue">0.0</span> <span class="small-muted">/ 5</span> · <span id="totalCount">0</span> reseñas</div>
+            </div>
+        </div>
+
+        <div id="resenasContainer" class="resenas-lista" aria-live="polite">
+            <div class="sin-reseñas" id="sinResenas">Aún no hay reseñas. Sé el primero en opinar 😊</div>
+        </div>
+    </section>
+</main>
+<footer>
+    <div class="contenedor footer-contenido">
+        <div class="footer-seccion">
+            <h3>HuertoHogar</h3>
+            <p>Llevando la frescura y calidad del campo a tu hogar.</p>
+
+            <div class="footer-seccion">
+                <h3>Contacto</h3>
+                <p>Email: <a href="mailto:contacto@huertohogar.cl">contacto@huertohogar.cl</a></p>
+                <p>Teléfono: +56 2 2345 6789</p>
+            </div>
+
+        </div>
+        <div class="footer-seccion">
+            <h3>Enlaces rápidos</h3>
+            <p><a href="index.html">Inicio</a></p>
+            <p><a href="categoria.html">Categorías</a></p>
+            <p><a href="registro.html">Registrarse</a></p>
+            <p><a href="login.html">Ingresar</a></p>
+            <a href="reseña.html">Reseñas</a>
+            <a href="pedido.html">Pedidos</a>
+            <a href="envio.html" aria-current="page">Envíos</a>
+            <p><a href="carrito.html">Carrito</a></p>
+        </div>
+    </div>
+    <div class="contenedor"><p>&copy; 2025 HuertoHogar</p></div>
+</footer>
+
+<script src="carrito.js" defer></script>
+<script src="pedido.js" defer></script>
+<script src="reseñas.js" defer></script>
+</body>
+</html>

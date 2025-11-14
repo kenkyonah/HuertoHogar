@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ingreso - HuertoHogar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="shortcut icon" href="assets/image/logo.png">
+    <script src="app.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="contenedor header-contenido">
+        <img src="image/logo.png" alt="HuertoHogar Logo" class="logo">
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="categoria.html">Categorías</a>
+            <a href="registro.html">Registrarse</a>
+            <a href="login.html" aria-current="page">Ingresar</a>
+            <p><a href="reseña.html">Reseñas</a></p>
+            <a href="pedido.html" aria-current="page">Pedidos</a>
+            <a href="envio.html" aria-current="page">Envíos</a>
+            <a href="carrito.html" class="carrito-link">🛒 Carrito (<span id="contadorCarrito">0</span>)</a>
+        </nav>
+    </div>
+</header>
+
+<main class="contenedor">
+    <section aria-labelledby="login-titulo">
+        <h2 id="login-titulo">Ingresar a HuertoHogar</h2>
+
+        <form id="formLogin" novalidate>
+            <div class="campo">
+                <label for="loginEmail">Correo electrónico</label>
+                <input id="loginEmail" name="loginEmail" type="email" placeholder="Ej: ana@mail.com" autocomplete="email" required />
+                <small class="error" id="err-login-email" aria-live="polite"></small>
+            </div>
+
+            <div class="campo">
+                <label for="loginPassword">Contraseña</label>
+                <input id="loginPassword" name="loginPassword" type="password" required minlength="8" />
+                <small class="error" id="err-login-password" aria-live="polite"></small>
+            </div>
+
+            <button class="btn" type="submit">Ingresar</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <div class="contenedor footer-contenido">
+        <div class="footer-seccion">
+            <h3>HuertoHogar</h3>
+            <p>Llevando la frescura y calidad del campo a tu hogar.</p>
+
+            <div class="footer-seccion">
+                <h3>Contacto</h3>
+                <p>Email: <a href="mailto:contacto@huertohogar.cl">contacto@huertohogar.cl</a></p>
+                <p>Teléfono: +56 2 2345 6789</p>
+            </div>
+
+        </div>
+        <div class="footer-seccion">
+            <h3>Enlaces rápidos</h3>
+            <p><a href="index.html">Inicio</a></p>
+            <p><a href="categoria.html">Categorías</a></p>
+            <p><a href="registro.html">Registrarse</a></p>
+            <p><a href="login.html">Ingresar</a></p>
+            <a href="reseña.html">Reseñas</a>
+            <a href="pedido.html">Pedidos</a>
+            <a href="envio.html" aria-current="page">Envíos</a>
+            <p><a href="carrito.html">Carrito</a></p>
+        </div>
+    </div>
+    <div class="contenedor"><p>&copy; 2025 HuertoHogar</p></div>
+</footer>
+
+<script src="carrito.js" defer></script>
+<script src="pedido.js" defer></script>
+</body>
+</html>
+
